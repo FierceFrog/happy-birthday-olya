@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>З Днем Народження, Олю!</title>
+
+    <!-- Google Fonts: Outfit (modern geometric) & Playfair Display (premium serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Background Animated Aurora -->
+    <div class="aurora-container">
+        <div class="aurora-orb orb-1"></div>
+        <div class="aurora-orb orb-2"></div>
+        <div class="aurora-orb orb-3"></div>
+        <div class="aurora-orb orb-4"></div>
+    </div>
+
+    <!-- Floating Audio Control -->
+    <button class="audio-control-btn" id="audioBtn" aria-label="Увімкнути музику">
+        <div class="equalizer-icon" id="equalizer">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <span class="audio-text" id="audioText">Play Music</span>
+    </button>
+
+    <!-- Main Content Wrapper -->
+    <main class="page-container">
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle fade-in">Сьогодні особливий день</p>
+                <h1 class="hero-title fade-in">
+                    <span class="accent-text">З Днем Народження,</span><br>
+                    <span class="name-text">Олю!</span>
+                </h1>
+                <p class="hero-description fade-in">Сторінка-привітання, створена з любов'ю, щоб подарувати тобі
+                    посмішку.
+                </p>
+                <div class="scroll-indicator fade-in" id="scrollIndicator">
+                    <span class="scroll-arrow"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- WISHES SECTION -->
+        <section class="wishes-section" id="wishes">
+            <div class="wishes-container">
+                <h2 class="wishes-heading">Бажаю тобі...</h2>
+                <div class="morphing-text-wrapper">
+                    <span class="morphing-text" id="morphingText">всесвіту щастя</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION (Memory Cards) -->
+        <section class="gallery-section" id="gallery">
+            <div class="gallery-header">
+                <h2 class="section-title">Ікона стилю</h2>
+                <p class="section-subtitle">Галерея чистісінького стилю та естетики</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="memory-card" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-image-wrapper">
+                            <img src="images/photo1.png" alt="Момент 1" class="card-img">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-date">ВЕРШИНА</span>
+                            <h3 class="card-caption">Підкорюєш світ так само легко, як і круті схили</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="memory-card" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-image-wrapper">
+                            <img src="images/photo2.png" alt="Момент 2" class="card-img">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-date">ХАРИЗМА</span>
+                            <h3 class="card-caption">Рівень впевненості, який неможливо уявити</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="memory-card" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-image-wrapper">
+                            <img src="images/photo3.png" alt="Момент 3" class="card-img">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-date">СЯЙВО</span>
+                            <h3 class="card-caption">Світиш так яскраво, що затьмарюєш сніг</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENVELOPE SECTION -->
+        <section class="letter-section" id="letter">
+            <div class="letter-header">
+                <h2 class="section-title">Тобі</h2>
+                <p class="section-subtitle">Текст, написаний без жодного копірайтера. Лише Gemini.</p>
+            </div>
+            <div class="envelope-wrapper" data-tilt>
+                <div class="envelope" id="envelope">
+                    <div class="flap top-flap"></div>
+                    <div class="pocket"></div>
+                    <div class="letter-content" id="letterContent">
+                        <div class="letter-inner">
+                            <h3 class="letter-title">Люба Олю!</h3>
+                            <p class="letter-paragraph">Вітаю тебе з твоїм днем народження! Ти — дивовижна людина, яка
+                                приносить світло і радість у життя всіх, хто тебе оточує. Твоя доброта, щирість та
+                                енергія надихають.</p>
+                            <p class="letter-paragraph">Бажаю тобі завжди залишатися такою ж яскравою, впевнено йти до
+                                своїх мрій та насолоджуватися кожною миттю цього життя. Нехай кожен день буде сповнений
+                                приємних сюрпризів та кохання!</p>
+                            <p class="letter-paragraph">Зі святом!</p>
+                        </div>
+                        <!-- Emmy the Pomeranian Companion -->
+                        <div class="emmy-companion" id="emmyCompanion">
+                            <div class="emmy-speech-bubble" id="emmyBubble">Гав!</div>
+                            <img src="images/emmy.png" alt="Шпіц Еммі" class="emmy-img">
+                        </div>
+                    </div>
+                    <div class="envelope-seal" id="seal">
+                        <svg viewBox="0 0 24 24" class="seal-svg">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                                fill="#ffffff" class="seal-heart"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER / CELEBRATION TRIGGER -->
+        <footer class="footer-section">
+            <div class="celebration-container">
+                <h3 class="celebration-title">Залишилась деталь</h3>
+                <p class="celebration-text">Загадай найзаповітніше бажання і натисни на кнопку</p>
+                <button class="celebrate-btn" id="celebrateBtn">
+                    <span class="btn-shine"></span>
+                    <span class="btn-text">Загадати бажання</span>
+                </button>
+            </div>
+            <p class="footer-copy">Зроблено з любов'ю для Олі &copy; 2026</p>
+        </footer>
+    </main>
+
+    <!-- Hidden Audio element for background ambient music -->
+    <audio id="bgMusic" loop>
+        <source src="audio/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Premium Wish Modal -->
+    <div id="wishModal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-image-wrapper">
+                <img src="images/Dulja.webp" alt="Wish Surprise" class="modal-image">
+            </div>
+            <h3 class="modal-text">Твоє бажання обов'язково збудеться :)</h3>
+            <button id="closeWishBtn" class="modal-close-btn">Дякую!</button>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
